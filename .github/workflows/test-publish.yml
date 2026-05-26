@@ -79,8 +79,8 @@ jobs:
       - name: Install project
         run: poetry install
 
-      - name: Copy test environment file
-        run: cp env.gitea_test .env
+      # - name: Copy test environment file
+      #   run: cp env.gitea_test .env
 
       - name: Log in to the Container registry
         uses: docker/login-action@v4

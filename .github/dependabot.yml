@@ -3,19 +3,21 @@ updates:
 - package-ecosystem: pip
   directory: "/"
   schedule:
-    interval: monthly
-    time: "02:20"
-  open-pull-requests-limit: 10
-- package-ecosystem: pip
-  directory: "/docs"
-  schedule:
-    interval: monthly
-    time: "02:20"
+    interval: cron
+    cronjob: "20 2 28 * *"
+
   open-pull-requests-limit: 10
 
 - package-ecosystem: github-actions
   directory: "/"
   schedule:
-    interval: monthly
-    time: "02:20"
+    interval: cron
+    cronjob: "20 2 28 * *"
   open-pull-requests-limit: 10
+
+# - package-ecosystem: pip
+#   directory: "/docs"
+#   schedule:
+#     interval: monthly
+#     time: "02:20"
+#   open-pull-requests-limit: 10
