@@ -73,6 +73,7 @@ COPY runtime_env.${ENV_STATE} ./.env
 COPY app ./app
 COPY templates ./templates
 COPY static ./static
+COPY storage ./storage
 
 # Expose the port that the application listens on.
 EXPOSE 5000

@@ -1,4 +1,4 @@
 """Top level module for fastapi application."""
 
-VERSION = "0.6.2"
+VERSION = "0.6.3"
 UNKNOWN = "Unknown"

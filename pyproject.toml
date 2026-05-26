@@ -2,7 +2,7 @@
 name = "orders"
 description = "Template for fastapi apps"
 license = "MIT"
-version = "0.6.2"
+version = "0.6.3"
 readme = "README.md"
 authors = [{name = "Quien Sabe", email = "qs5779@mail.com"}]
 requires-python = '>=3.12,<4.0'
@@ -44,7 +44,7 @@ requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
 
 [tool.black]
-target-version = ["py311", "py312", "py313"]
+target-version = ["py312"]
 
 [tool.nitpick]
 style = "github://qs5779/devtools/nitpick/nitpick-wtf-style.toml"
