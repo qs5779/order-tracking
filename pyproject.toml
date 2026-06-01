@@ -27,7 +27,7 @@ optional = true
 
 [tool.poetry.group.dev.dependencies]
 isort = "^8.0"
-black = "^26.0"
+black = "^26.5"
 flake8-pytest-style = "^2.0"
 wemake-python-styleguide = "^1.0"
 mypy = "^2.0"
