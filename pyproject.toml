@@ -37,7 +37,7 @@ httpx = "^0.28.0"
 # pytest-cov = "^6.0.0"
 pytest = "^9.0"
 pytest-cov = "^7.0"
-ruff = "^0.15"
+ruff = "^0.16"
 
 [build-system]
 requires = ["poetry-core"]
